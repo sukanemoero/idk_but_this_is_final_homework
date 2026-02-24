@@ -1,0 +1,108 @@
+Allocatable:
+  cpu:                16
+  ephemeral-storage:  475769140056
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  memory:             16073692Ki
+--
+  Normal   NodeAllocatableEnforced         3h12m                   kubelet           Updated Node Allocatable limit across pods
+  Normal   RegisteredNode                  3h12m                   node-controller   Node moero event: Registered Node moero in Controller
+  Normal   NodePasswordValidationComplete  3h12m                   k3s-supervisor    Deferred node password secret validation complete
+  Normal   CertificateExpirationOK         145m                    k3s-cert-monitor  Node and Certificate Authority certificates managed by k3s are OK
+  Normal   NodeHasNoDiskPressure           145m                    kubelet           Node moero status is now: NodeHasNoDiskPressure
+  Normal   NodeHasSufficientPID            145m                    kubelet           Node moero status is now: NodeHasSufficientPID
+--
+  Normal   NodeAllocatableEnforced         145m                    kubelet           Updated Node Allocatable limit across pods
+  Warning  InvalidDiskCapacity             145m                    kubelet           invalid capacity 0 on image filesystem
+  Normal   Starting                        145m                    kubelet           Starting kubelet.
+  Normal   RegisteredNode                  145m                    node-controller   Node moero event: Registered Node moero in Controller
+  Normal   NodePasswordValidationComplete  144m                    k3s-supervisor    Deferred node password secret validation complete
+  Normal   NodeHasSufficientMemory         143m                    kubelet           Node moero status is now: NodeHasSufficientMemory
+--
+  Normal   NodeAllocatableEnforced         143m                    kubelet           Updated Node Allocatable limit across pods
+  Normal   RegisteredNode                  143m                    node-controller   Node moero event: Registered Node moero in Controller
+  Normal   NodePasswordValidationComplete  143m                    k3s-supervisor    Deferred node password secret validation complete
+  Warning  InvalidDiskCapacity             141m                    kubelet           invalid capacity 0 on image filesystem
+  Normal   NodeAllocatableEnforced         141m                    kubelet           Updated Node Allocatable limit across pods
+  Normal   NodeHasSufficientMemory         141m                    kubelet           Node moero status is now: NodeHasSufficientMemory
+  Normal   NodeHasNoDiskPressure           141m                    kubelet           Node moero status is now: NodeHasNoDiskPressure
+  Normal   NodeHasSufficientPID            141m                    kubelet           Node moero status is now: NodeHasSufficientPID
+  Normal   Starting                        141m                    kubelet           Starting kubelet.
+  Normal   CertificateExpirationOK         141m                    k3s-cert-monitor  Node and Certificate Authority certificates managed by k3s are OK
+--
+  Normal   NodeAllocatableEnforced         125m                    kubelet           Updated Node Allocatable limit across pods
+  Normal   Starting                        125m                    kubelet           Starting kubelet.
+  Normal   NodeHasSufficientMemory         125m                    kubelet           Node moero status is now: NodeHasSufficientMemory
+  Normal   NodeHasNoDiskPressure           125m                    kubelet           Node moero status is now: NodeHasNoDiskPressure
+  Normal   NodeHasSufficientPID            125m                    kubelet           Node moero status is now: NodeHasSufficientPID
+  Normal   CertificateExpirationOK         125m                    k3s-cert-monitor  Node and Certificate Authority certificates managed by k3s are OK
+--
+  Normal   NodeAllocatableEnforced         119m                    kubelet           Updated Node Allocatable limit across pods
+  Normal   CertificateExpirationOK         119m                    k3s-cert-monitor  Node and Certificate Authority certificates managed by k3s are OK
+  Normal   NodeHasSufficientMemory         119m                    kubelet           Node moero status is now: NodeHasSufficientMemory
+  Normal   NodeHasNoDiskPressure           119m                    kubelet           Node moero status is now: NodeHasNoDiskPressure
+  Normal   NodeHasSufficientPID            119m                    kubelet           Node moero status is now: NodeHasSufficientPID
+  Normal   RegisteredNode                  119m                    node-controller   Node moero event: Registered Node moero in Controller
+--
+  Normal   NodeAllocatableEnforced         104m                    kubelet           Updated Node Allocatable limit across pods
+  Normal   Starting                        104m                    kubelet           Starting kubelet.
+  Warning  InvalidDiskCapacity             104m                    kubelet           invalid capacity 0 on image filesystem
+  Normal   CertificateExpirationOK         104m                    k3s-cert-monitor  Node and Certificate Authority certificates managed by k3s are OK
+  Normal   NodeHasSufficientMemory         104m                    kubelet           Node moero status is now: NodeHasSufficientMemory
+  Normal   NodeHasNoDiskPressure           104m                    kubelet           Node moero status is now: NodeHasNoDiskPressure
+--
+  Normal   NodeAllocatableEnforced         92m                     kubelet           Updated Node Allocatable limit across pods
+  Normal   NodeHasSufficientMemory         92m                     kubelet           Node moero status is now: NodeHasSufficientMemory
+  Normal   NodeHasNoDiskPressure           92m                     kubelet           Node moero status is now: NodeHasNoDiskPressure
+  Normal   NodeHasSufficientPID            92m                     kubelet           Node moero status is now: NodeHasSufficientPID
+  Normal   RegisteredNode                  92m                     node-controller   Node moero event: Registered Node moero in Controller
+  Normal   NodePasswordValidationComplete  92m                     k3s-supervisor    Deferred node password secret validation complete
+--
+  Normal   NodeAllocatableEnforced         86m                     kubelet           Updated Node Allocatable limit across pods
+  Normal   NodeHasSufficientMemory         86m                     kubelet           Node moero status is now: NodeHasSufficientMemory
+  Normal   NodeHasNoDiskPressure           86m                     kubelet           Node moero status is now: NodeHasNoDiskPressure
+  Normal   NodeHasSufficientPID            86m                     kubelet           Node moero status is now: NodeHasSufficientPID
+  Normal   RegisteredNode                  86m                     node-controller   Node moero event: Registered Node moero in Controller
+  Normal   NodePasswordValidationComplete  86m                     k3s-supervisor    Deferred node password secret validation complete
+--
+  Normal   NodeAllocatableEnforced         71m                     kubelet           Updated Node Allocatable limit across pods
+  Normal   NodeHasSufficientMemory         71m                     kubelet           Node moero status is now: NodeHasSufficientMemory
+  Normal   NodeHasNoDiskPressure           71m                     kubelet           Node moero status is now: NodeHasNoDiskPressure
+  Normal   NodeHasSufficientPID            71m                     kubelet           Node moero status is now: NodeHasSufficientPID
+  Normal   RegisteredNode                  71m                     node-controller   Node moero event: Registered Node moero in Controller
+  Normal   NodePasswordValidationComplete  71m                     k3s-supervisor    Deferred node password secret validation complete
+--
+  Normal   NodeAllocatableEnforced         56m                     kubelet           Updated Node Allocatable limit across pods
+  Normal   NodeHasSufficientMemory         56m                     kubelet           Node moero status is now: NodeHasSufficientMemory
+  Normal   CertificateExpirationOK         56m                     k3s-cert-monitor  Node and Certificate Authority certificates managed by k3s are OK
+  Normal   NodeHasSufficientPID            56m                     kubelet           Node moero status is now: NodeHasSufficientPID
+  Normal   RegisteredNode                  56m                     node-controller   Node moero event: Registered Node moero in Controller
+  Normal   NodePasswordValidationComplete  56m                     k3s-supervisor    Deferred node password secret validation complete
+--
+  Normal   NodeAllocatableEnforced         42m                     kubelet           Updated Node Allocatable limit across pods
+  Normal   NodeHasSufficientMemory         42m                     kubelet           Node moero status is now: NodeHasSufficientMemory
+  Normal   NodeHasNoDiskPressure           42m                     kubelet           Node moero status is now: NodeHasNoDiskPressure
+  Normal   NodeHasSufficientPID            42m                     kubelet           Node moero status is now: NodeHasSufficientPID
+  Normal   RegisteredNode                  42m                     node-controller   Node moero event: Registered Node moero in Controller
+  Normal   NodePasswordValidationComplete  42m                     k3s-supervisor    Deferred node password secret validation complete
+--
+  Normal   NodeAllocatableEnforced         38m                     kubelet           Updated Node Allocatable limit across pods
+  Normal   NodeHasNoDiskPressure           38m                     kubelet           Node moero status is now: NodeHasNoDiskPressure
+  Normal   NodeHasSufficientPID            38m                     kubelet           Node moero status is now: NodeHasSufficientPID
+  Normal   RegisteredNode                  38m                     node-controller   Node moero event: Registered Node moero in Controller
+  Normal   NodePasswordValidationComplete  38m                     k3s-supervisor    Deferred node password secret validation complete
+  Normal   NodeHasNoDiskPressure           37m                     kubelet           Node moero status is now: NodeHasNoDiskPressure
+--
+  Normal   NodeAllocatableEnforced         37m                     kubelet           Updated Node Allocatable limit across pods
+  Normal   NodeHasSufficientMemory         37m                     kubelet           Node moero status is now: NodeHasSufficientMemory
+  Normal   CertificateExpirationOK         37m                     k3s-cert-monitor  Node and Certificate Authority certificates managed by k3s are OK
+  Normal   NodeHasSufficientPID            37m                     kubelet           Node moero status is now: NodeHasSufficientPID
+  Normal   RegisteredNode                  36m                     node-controller   Node moero event: Registered Node moero in Controller
+  Normal   NodePasswordValidationComplete  36m                     k3s-supervisor    Deferred node password secret validation complete
+--
+  Normal   NodeAllocatableEnforced         23m                     kubelet           Updated Node Allocatable limit across pods
+  Normal   NodeHasSufficientMemory         23m                     kubelet           Node moero status is now: NodeHasSufficientMemory
+  Normal   NodeHasNoDiskPressure           23m                     kubelet           Node moero status is now: NodeHasNoDiskPressure
+  Normal   NodeHasSufficientPID            23m                     kubelet           Node moero status is now: NodeHasSufficientPID
+  Normal   RegisteredNode                  23m                     node-controller   Node moero event: Registered Node moero in Controller
+  Normal   NodePasswordValidationComplete  23m                     k3s-supervisor    Deferred node password secret validation complete

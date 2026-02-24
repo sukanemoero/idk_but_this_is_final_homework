@@ -1,0 +1,24 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: llm-qwen-cuda
+  namespace: lab-01
+spec:
+  containers:
+  - name: qwen-engine
+    image: 127.0.0.1:8080/lab-01/qwen-test:v1-cuda
+    env:
+      - name: VLLM_DEVICE
+        value: "cuda"
+    resources:
+      limits:
+        nvidia.com/gpu: "1" # 關鍵：請求 GPU 資源
+    args:
+      - "--model"
+      - "/app/model"
+      - "--device"
+      - "cuda"
+      - "--dtype"
+      - "half"           # GPU 模式建議使用半精度
+      - "--gpu-memory-utilization"
+      - "0.9"

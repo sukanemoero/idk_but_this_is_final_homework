@@ -1,0 +1,48 @@
+piVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ai-app-deployment
+  namespace: default
+  labels:
+    app: fastapi-ai-app  
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: fastapi-ai-app
+  template:
+    metadata:
+      labels:
+        app: fastapi-ai-app  
+    spec:
+      containers:
+      - name: fastapi-container
+        image: your-repo/ai-app:latest  
+        ports:
+        - containerPort: 8000
+        env:
+        - name: OPENAI_API_KEY
+          valueFrom:
+            secretKeyRef:
+              name: ai-secrets
+              key: openai-key
+        resources:
+          limits:
+            cpu: "500m"
+            memory: "512Mi"
+          requests:
+            cpu: "250m"
+            memory: "256Mi"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: ai-app-service
+spec:
+  selector:
+    app: fastapi-ai-app
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8000
+  type: ClusterIP

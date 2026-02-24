@@ -1,0 +1,38 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: llm-qwen-final-cpu
+  namespace: lab-01
+spec:
+  containers:
+  - name: qwen-cpu
+    image: 127.0.0.1:8080/lab-01/qwen-test:v1-cuda
+    imagePullPolicy: IfNotPresent
+    env:
+      - name: VLLM_DEVICE
+        value: "cpu"
+      # CPUでの並列処理を最適化するための設定
+      - name: OMP_NUM_THREADS
+        value: "8" 
+      - name: MKL_NUM_THREADS
+        value: "8"
+    resources:
+      requests:
+        cpu: "4"
+        memory: "8Gi"
+      limits:
+        cpu: "8"
+        memory: "12Gi"
+    command: ["python3", "-m", "vllm.entrypoints.openai.api_server"]
+    args:
+      - "--model"
+      - "/app/model"
+      - "--device"
+      - "cpu"           # 強制指定為 CPU
+      - "--dtype"
+      - "float32"       # CPU 必須使用 fp32
+      - "--enforce-eager"
+      - "--distributed-executor-backend"
+      - "mp"            # 避免使用可能會去偵測 GPU 的分散式後端
+      - "--max-model-len"
+      - "2048"

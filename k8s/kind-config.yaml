@@ -1,0 +1,23 @@
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+networking:
+  disableDefaultCNI: true
+
+# 👇 把 containerdConfigPatches 移到這裡（根目錄層級）
+containerdConfigPatches:
+- |-
+  [plugins."io.containerd.grpc.v1.cri"]
+    enable_cdi = true
+
+nodes:
+- role: control-plane
+  extraMounts:
+    - hostPath: /sys/fs/bpf
+      containerPath: /sys/fs/bpf
+      readOnly: false # 必須為 false
+    - hostPath: /dev/nvidia0
+      containerPath: /dev/nvidia0
+    - hostPath: /dev/nvidiactl
+      containerPath: /dev/nvidiactl
+    - hostPath: /dev/nvidia-uvm
+      containerPath: /dev/nvidia-uvm

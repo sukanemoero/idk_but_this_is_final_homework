@@ -1,0 +1,29 @@
+[project]
+name = "CiliumLitellm"
+version = "0.1.0"
+description = "Litellm api via Cilium and FastAPI."
+readme = "README.md"
+requires-python = "<3.14,>=3.13"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "litellm>=1.50.0",
+    "prometheus-client>=0.21.0",
+    "pydantic>=2.9.0",
+    "python-dotenv>=1.0.1",
+    "loguru>=0.7.3",
+    "python-jose>=3.5.0",
+    "kubernetes>=35.0.0",
+    "redis>=7.1.1",
+    "kubernetes-asyncio>=35.0.0",
+    "ruff>=0.15.2",
+]
+
+[tool.uv]
+environments = [
+    "sys_platform == 'linux'"
+]
+
+[tool.uv.workspace]
+members = ["day7"]
+exclude = ["day7"]

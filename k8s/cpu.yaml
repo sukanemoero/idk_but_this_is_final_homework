@@ -1,0 +1,24 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: llm-qwen-cpu
+  namespace: lab-01
+spec:
+  containers:
+  - name: qwen-engine
+    image: 127.0.0.1:8080/lab-01/qwen-test:v1-cuda
+    env:
+      - name: VLLM_DEVICE
+        value: "cpu"
+    args:
+      - "--model"
+      - "/app/model"
+      - "--device"
+      - "cpu"
+      - "--dtype"
+      - "float32"       # CPU 模式必須強制 FP32
+      - "--enforce-eager"
+      - "--distributed-executor-backend"
+      - "mp"            # 避開 Ray 等分散式偵測
+      - "--max-model-len"
+      - "2048"
